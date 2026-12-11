@@ -48,4 +48,5 @@ cd ExerMiner-2.7.0-linux-x86_64
 
 
 
-windows soon.....
+### windows 
+soon.....
