@@ -41,7 +41,6 @@ TOTAL          173.9             1340W              32/0/0      0.130   up 6m
    - Wallet and worker template: `%WAL%.%WORKER_NAME%`
    - Pool URL: `vela.suprnova.cc:7601`
 
-The HiveOS dashboard shows the rate per card (as `H`), accepted / rejected shares, temperatures and fans.
 
 ### Linux
 
