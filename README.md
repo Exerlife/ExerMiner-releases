@@ -4,12 +4,6 @@ ExerMiner mines **Vela** on NVIDIA GPUs through a stratum pool (vela.suprnova.cc
 of Vela's Proof-of-Inference and produces bit-exact results (x0, R and all 9,415 leaves match the official reference).
 Every GPU runs a self-test against golden results at start and on any sign of wrong results.
 
-## Dev fee: 3.5%
-
-- **ExerMiner keeps 3.5% of mining time as a dev fee.** It is the same for everyone and cannot be turned off.
-- How it works: once per hour the miner mines for **126 seconds** (3600 s x 3.5%) on `vela.suprnova.cc:7601` (the
-  public pool port) to the developer's address `vela1qv2pssjlcgmyq0vz8j35q8su5np9zt08t7vsyw5`, then switches back to
-  your pool. Time spent connecting is not charged to you.
 
 
 ## tested cards
@@ -22,13 +16,27 @@ The OC on Hiveos
 
 for who want run at low powar setup just lower the core lock down two 1250-1400 for 30xx series 
 
+```bash
+
+GPU  Card      inf/s  Temp  Fan  Power  Core   Mem  A/R/S       inf/J
+0    3080      38.30   59C   0%   319W  1695 10076  8/0/0       0.120
+1    3070      26.99   67C  90%   212W  1800  7626  1/0/0       0.127
+2    3070      26.96   61C  90%   214W  1800  7626  2/0/0       0.126
+3    3070      27.26   63C  90%   198W  1800  7626  7/0/0       0.138
+4    3070      27.15   55C  60%   204W  1800  7626  11/0/0      0.133
+5    3070      27.29   58C  62%   193W  1800  7626  3/0/0       0.141
+TOTAL          173.9             1340W              32/0/0      0.130   up 6m
+```
+
+
+
 ### HiveOS fligheet
 
 1. Flight sheet -> Coin `VELA` (or any), Wallet = your Vela address, Pool = `vela.suprnova.cc:7601`
    (configure in miner).
 2. Miner: **Custom** -> Setup Miner Config:
    - Miner name: `ExerMiner`
-   - Installation URL: the `ExerMiner-2.7.0.tar.gz` link of this release
+   - Installation URL: the `https://github.com/Exerlife/ExerMiner-releases/releases/download/v2.7.0/ExerMiner-2.7.0.tar.gz` or link of last release
    - Hash algorithm: `vela`
    - Wallet and worker template: `%WAL%.%WORKER_NAME%`
    - Pool URL: `vela.suprnova.cc:7601`
@@ -47,6 +55,16 @@ cd ExerMiner-2.7.0-linux-x86_64
 
 
 
-
+links
+https://github.com/Exerlife/ExerMiner-releases/releases/download/v2.7.0/ExerMiner-2.7.0-linux-x86_64.tar.gz - windwos
+https://github.com/Exerlife/ExerMiner-releases/releases/download/v2.7.0/ExerMiner-2.7.0.tar.gz - hiveos 
 ### windows 
 soon.....
+
+
+## Dev fee: 3.5%
+
+- **ExerMiner keeps 3.5% of mining time as a dev fee.** It is the same for everyone and cannot be turned off.
+- How it works: once per hour the miner mines for **126 seconds** (3600 s x 3.5%) on `vela.suprnova.cc:7601` (the
+  public pool port) to the developer's address `vela1qv2pssjlcgmyq0vz8j35q8su5np9zt08t7vsyw5`, then switches back to
+  your pool. Time spent connecting is not charged to you.
