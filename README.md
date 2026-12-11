@@ -6,6 +6,7 @@ Benchmarks:
 
 GPU	Hashrate	Clocks
 RTX 3080	up to 38.7 inf/s	core +150 (1750 abs), mem +1650
+
 RTX 3070	up to 27.7 inf/s	core +150 (1800 abs), mem +1650-1700
 
 Linux and HiveOS
