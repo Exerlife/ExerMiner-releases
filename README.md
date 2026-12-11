@@ -5,6 +5,8 @@ Sharing a Vela miner I've been working on, currently the fastest option I'm awar
 Benchmarks:
 
 GPU	Hashrate	Clocks
+
+
 RTX 3080	up to 38.7 inf/s	core +150 (cclock 1725), mem +1650
 
 RTX 3070	up to 27.7 inf/s	core +150 (cclock up to 1825s, mem offset +1650-1700
