@@ -13,8 +13,6 @@ Every GPU runs a self-test against golden results at start and on any sign of wr
 
 
 ## tested cards
-
-
 Measured with 2.6.0 (2.7.0 has the same engine), one card at a time, stock clocks: RTX 3070 **27.3 inf/s** (~173 W),
 RTX 3080 **38.6 inf/s** (~318 W). These are gross rates; the dev fee takes 3.5% of the time.
 
@@ -49,3 +47,5 @@ cd ExerMiner-2.7.0-linux-x86_64
 
 
 
+
+windows soon.....
