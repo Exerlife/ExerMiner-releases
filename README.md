@@ -67,3 +67,6 @@ soon.....
 - How it works: once per hour the miner mines for **126 seconds** (3600 s x 3.5%) on `vela.suprnova.cc:7601` (the
   public pool port) to the developer's address `vela1qv2pssjlcgmyq0vz8j35q8su5np9zt08t7vsyw5`, then switches back to
   your pool. Time spent connecting is not charged to you.
+
+
+  discrod id for any ask 244522801573265409
