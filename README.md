@@ -55,7 +55,7 @@ cd ExerMiner-2.7.0-linux-x86_64
 
 
 links
-https://github.com/Exerlife/ExerMiner-releases/releases/download/v2.7.0/ExerMiner-2.7.0-linux-x86_64.tar.gz - windwos
+https://github.com/Exerlife/ExerMiner-releases/releases/download/v2.7.0/ExerMiner-2.7.0-linux-x86_64.tar.gz - 
 https://github.com/Exerlife/ExerMiner-releases/releases/download/v2.7.0/ExerMiner-2.7.0.tar.gz - hiveos 
 ### windows 
 soon.....
