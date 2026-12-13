@@ -41,6 +41,12 @@ TOTAL          173.9             1340W              32/0/0      0.130   up 6m
    - Wallet and worker template: `%WAL%.%WORKER_NAME%`
    - Pool URL: `vela.suprnova.cc:7601`
 
+   or the command ready to paste in hiveos 
+   
+```bash
+{"isFavorite":false,"items":[{"coin":"VELA","pool_ssl":false,"wal_id":11209188,"dpool_ssl":false,"miner":"custom","miner_alt":"ExerMiner","miner_config":{"url":"vela.suprnova.cc:7601","algo":"vela","pass":"x","miner":"ExerMiner","template":"%WAL%.%WORKER_NAME%","install_url":"https://github.com/Exerlife/ExerMiner-releases/releases/download/v2.7.0/ExerMiner-2.7.0.tar.gz"},"pool_geo":[]}]}
+```
+
 
 ### Linux
 
@@ -55,7 +61,8 @@ cd ExerMiner-2.7.0-linux-x86_64
 
 
 links
-https://github.com/Exerlife/ExerMiner-releases/releases/download/v2.7.0/ExerMiner-2.7.0-linux-x86_64.tar.gz - 
+
+https://github.com/Exerlife/ExerMiner-releases/releases/download/v2.7.0/ExerMiner-2.7.0-linux-x86_64.tar.gz - linx
 https://github.com/Exerlife/ExerMiner-releases/releases/download/v2.7.0/ExerMiner-2.7.0.tar.gz - hiveos 
 ### windows 
 soon.....
