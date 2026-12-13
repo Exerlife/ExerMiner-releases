@@ -44,7 +44,7 @@ TOTAL          173.9             1340W              32/0/0      0.130   up 6m
    or the command ready to paste in hiveos
    
    <img width="1177" height="326" alt="image" src="https://github.com/user-attachments/assets/85545ba2-11a2-4606-946f-7949ae7ddf67" />
-
+The command is 
 ```bash
 {"isFavorite":false,"items":[{"coin":"VELA","pool_ssl":false,"wal_id":11209188,"dpool_ssl":false,"miner":"custom","miner_alt":"ExerMiner","miner_config":{"url":"vela.suprnova.cc:7601","algo":"vela","pass":"x","miner":"ExerMiner","template":"%WAL%.%WORKER_NAME%","install_url":"https://github.com/Exerlife/ExerMiner-releases/releases/download/v2.7.0/ExerMiner-2.7.0.tar.gz"},"pool_geo":[]}]}
 ```
