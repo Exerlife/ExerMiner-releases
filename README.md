@@ -1,4 +1,4 @@
-# ExerMiner 2.7.0 — Vela GPU miner (Proof-of-Inference, Fork-M / payload v4)
+<img width="1577" height="476" alt="image" src="https://github.com/user-attachments/assets/658abe91-42ac-4d50-9fac-f827c6bb23cd" /><img width="1577" height="476" alt="image" src="https://github.com/user-attachments/assets/deb9ed1d-8fe5-4b76-b189-d7a7a8f814e3" /># ExerMiner 2.7.0 — Vela GPU miner (Proof-of-Inference, Fork-M / payload v4)
 
 ExerMiner mines **Vela** on NVIDIA GPUs through a stratum pool (vela.suprnova.cc). It runs the integer sd-turbo model
 of Vela's Proof-of-Inference and produces bit-exact results (x0, R and all 9,415 leaves match the official reference).
@@ -41,8 +41,10 @@ TOTAL          173.9             1340W              32/0/0      0.130   up 6m
    - Wallet and worker template: `%WAL%.%WORKER_NAME%`
    - Pool URL: `vela.suprnova.cc:7601`
 
-   or the command ready to paste in hiveos 
+   or the command ready to paste in hiveos
    
+   <img width="1577" height="476" alt="image" src="https://github.com/user-attachments/assets/85545ba2-11a2-4606-946f-7949ae7ddf67" />
+
 ```bash
 {"isFavorite":false,"items":[{"coin":"VELA","pool_ssl":false,"wal_id":11209188,"dpool_ssl":false,"miner":"custom","miner_alt":"ExerMiner","miner_config":{"url":"vela.suprnova.cc:7601","algo":"vela","pass":"x","miner":"ExerMiner","template":"%WAL%.%WORKER_NAME%","install_url":"https://github.com/Exerlife/ExerMiner-releases/releases/download/v2.7.0/ExerMiner-2.7.0.tar.gz"},"pool_geo":[]}]}
 ```
